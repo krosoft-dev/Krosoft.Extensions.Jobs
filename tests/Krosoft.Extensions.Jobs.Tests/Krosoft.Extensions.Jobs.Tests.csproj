@@ -3,6 +3,6 @@
     <ProjectReference Include="..\..\src\Krosoft.Extensions.Jobs\Krosoft.Extensions.Jobs.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Krosoft.Extensions.Testing" Version="2026.11.30.14505" />
+    <PackageReference Include="Krosoft.Extensions.Testing" Version="2026.12.3.14581" />
   </ItemGroup>
 </Project>
