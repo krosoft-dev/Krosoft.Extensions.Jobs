@@ -5,7 +5,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="Krosoft.Extensions.Core" Version="2026.11.27.14276" />
+    <PackageReference Include="Krosoft.Extensions.Core" Version="2026.12.9.14841" />
   </ItemGroup>
 
   <ItemGroup>

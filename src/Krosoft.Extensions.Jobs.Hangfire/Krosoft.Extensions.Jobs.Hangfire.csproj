@@ -17,7 +17,7 @@
 		<PackageReference Include="Hangfire.InMemory" Version="1.0.0" />
 		<PackageReference Include="Hangfire.Dashboard.Basic.Authentication" Version="8.0.0" />
 		<PackageReference Include="Hangfire.DynamicJobs" Version="0.3.0" />
-		<PackageReference Include="Krosoft.Extensions.Core" Version="2026.11.27.14276" />
+		<PackageReference Include="Krosoft.Extensions.Core" Version="2026.12.9.14841" />
 		<PackageReference Include="Krosoft.Extensions.Mapping" Version="2026.11.28.14326" />
 	</ItemGroup>
 	<ItemGroup>
