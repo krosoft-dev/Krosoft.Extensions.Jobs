@@ -4,10 +4,10 @@
         <Description>Package pour faciliter le stockage de jobs Hangfire avec Redis.</Description>
     </PropertyGroup>
     <ItemGroup>
-        <PackageReference Include="Hangfire.Redis.StackExchange" Version="1.12.0" />
+        <PackageReference Include="Hangfire.Redis.StackExchange" Version="1.13.0" />
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="StackExchange.Redis" Version="2.12.14" />
+        <PackageReference Include="StackExchange.Redis" Version="2.13.23" />
     </ItemGroup>
     <ItemGroup>
         <ProjectReference Include="..\Krosoft.Extensions.Jobs.Hangfire\Krosoft.Extensions.Jobs.Hangfire.csproj" />
